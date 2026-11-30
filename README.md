@@ -1,4 +1,4 @@
-## Hello
+## Hello!
 This is Nitish Maurya an electrical engineering graduate with a strong foundation in power electronics, network analysis, and control systems, working toward a career as an EV Design Engineer in the Indian electric vehicle industry.
 
 I use MATLAB,Simulink,Simscape,LT spice for hands-on modeling and simulation. My long-term goal is to build a research-driven career by combining electrical engineering, electronics, power electronics, control systems, and AI.
