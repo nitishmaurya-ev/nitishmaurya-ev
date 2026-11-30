@@ -1,5 +1,11 @@
 ## Hi there 👋
+Electrical Engineering graduate with a strong foundation in power electronics, network analysis, and control systems, working toward a career as an EV Design Engineer in the Indian electric vehicle industry.
 
+I use MATLAB,Simulink,Simscape,LT spice for hands-on modeling and simulation. My long-term goal is to build a research-driven career by combining electrical engineering, electronics, power electronics, control systems, and AI.
+
+Currently: Building depth in EV systems, motor drives, and battery and power electronics concepts.
+
+https://github.com/nitishmaurya-ev/boost-converter-ltspice
 <!--
 **nitishmaurya-ev/nitishmaurya-ev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
